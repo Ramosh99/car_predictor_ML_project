@@ -1,0 +1,12 @@
+catboost
+shap
+streamlit
+beautifulsoup4
+selenium
+pandas
+scikit-learn
+matplotlib
+seaborn
+requests
+lxml
+webdriver-manager
